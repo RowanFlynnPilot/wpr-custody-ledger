@@ -1,59 +1,59 @@
 {
- "report_date": "2026-11-20",
- "previous_date": "2026-11-13",
- "year_ago_date": "2025-11-21",
+ "report_date": "2026-11-27",
+ "previous_date": "2026-11-20",
+ "year_ago_date": "2025-11-28",
  "population": {
-  "value": 23959,
-  "week_change": 24,
-  "year_change": 494,
-  "record": true,
-  "record_streak": 1,
+  "value": 23946,
+  "week_change": -13,
+  "year_change": 516,
+  "record": false,
+  "record_streak": 0,
   "prior_peak": {
-   "date": "2026-10-30",
-   "value": 23936
+   "date": "2026-11-20",
+   "value": 23959
   }
  },
  "crowding": {
-  "capacity": 17884,
+  "capacity": 17888,
   "capacity_type": "design",
-  "percent": 134.0,
-  "over_capacity": 6075,
-  "contract_beds": 516,
+  "percent": 133.9,
+  "over_capacity": 6058,
+  "contract_beds": 520,
   "record_percent": 134.1,
   "record_date": "2026-10-09"
  },
  "men": {
-  "value": 22228,
-  "week_change": 31,
-  "year_change": 400,
+  "value": 22220,
+  "week_change": -8,
+  "year_change": 429,
   "record": false,
-  "percent": 131.5
+  "percent": 131.4
  },
  "women": {
-  "value": 1731,
-  "week_change": -7,
-  "year_change": 94,
+  "value": 1726,
+  "week_change": -5,
+  "year_change": 87,
   "record": false,
-  "percent": 176.8
+  "percent": 176.3
  },
  "county_jails": {
-  "value": 488,
-  "week_change": 17,
-  "year_change": 169,
+  "value": 492,
+  "week_change": 4,
+  "year_change": 170,
   "record": false,
   "jails_holding": 12,
-  "jails_listed": 25
+  "jails_listed": 26
  },
  "juvenile": {
-  "value": 121,
-  "week_change": -2,
+  "value": 122,
+  "week_change": 1,
   "year_change": 15,
   "record": false
  },
  "supervision": {
-  "population": 64000,
+  "population": 63995,
   "as_of": "2026-09-30",
-  "holds": 824
+  "holds": 835
  },
  "facilities": {
   "over_capacity": 35,
@@ -62,101 +62,101 @@
    {
     "id": "milwaukee-womens",
     "name": "Milwaukee Women's Correctional Center",
-    "population": 105,
+    "population": 106,
     "capacity": 42,
-    "percent": 250.0
+    "percent": 252.4
    },
    {
     "id": "drug-abuse",
     "name": "Drug Abuse Correctional Center",
-    "population": 307,
+    "population": 310,
     "capacity": 125,
-    "percent": 245.6
+    "percent": 248.0
    },
    {
     "id": "ellsworth",
     "name": "Robert E. Ellsworth Correctional Center",
-    "population": 505,
+    "population": 508,
     "capacity": 230,
-    "percent": 219.6
+    "percent": 220.9
    },
    {
     "id": "mcnaughton",
     "name": "McNaughton Correctional Center",
-    "population": 118,
+    "population": 119,
     "capacity": 55,
-    "percent": 214.5
+    "percent": 216.4
    },
    {
     "id": "oakhill",
     "name": "Oakhill Correctional Institution",
-    "population": 875,
+    "population": 878,
     "capacity": 409,
-    "percent": 213.9
+    "percent": 214.7
    }
   ],
   "largest_gains": [
    {
-    "id": "st-croix",
-    "name": "St. Croix Correctional Center",
-    "population": 116,
-    "week_change": 9
-   },
-   {
-    "id": "dodge",
-    "name": "Dodge Correctional Institution",
-    "population": 1735,
+    "id": "black-river",
+    "name": "Black River Correctional Center",
+    "population": 136,
     "week_change": 7
    },
    {
-    "id": "stanley",
-    "name": "Stanley Correctional Institution",
-    "population": 1590,
-    "week_change": 7
-   },
-   {
-    "id": "msdf",
-    "name": "Milwaukee Secure Detention Facility",
-    "population": 506,
-    "week_change": 6
-   },
-   {
-    "id": "fox-lake",
-    "name": "Fox Lake Correctional Institution",
-    "population": 1403,
+    "id": "jackson",
+    "name": "Jackson Correctional Institution",
+    "population": 991,
     "week_change": 5
+   },
+   {
+    "id": "waupaca-county-jail",
+    "name": "Waupaca County Jail",
+    "population": 33,
+    "week_change": 5
+   },
+   {
+    "id": "winnebago",
+    "name": "Winnebago Correctional Center",
+    "population": 295,
+    "week_change": 4
+   },
+   {
+    "id": "marshall-sherrer",
+    "name": "Marshall E. Sherrer Correctional Center",
+    "population": 58,
+    "week_change": 4
    }
   ],
   "largest_drops": [
    {
-    "id": "racine",
-    "name": "Racine Correctional Institution",
-    "population": 1781,
+    "id": "dodge",
+    "name": "Dodge Correctional Institution",
+    "population": 1720,
     "week_change": -15
    },
    {
-    "id": "black-river",
-    "name": "Black River Correctional Center",
-    "population": 129,
-    "week_change": -6
+    "id": "msdf",
+    "name": "Milwaukee Secure Detention Facility",
+    "population": 496,
+    "week_change": -10
    },
    {
     "id": "taycheedah",
     "name": "Taycheedah Correctional Institution",
-    "population": 1067,
+    "population": 1058,
+    "week_change": -9
+   },
+   {
+    "id": "stanley",
+    "name": "Stanley Correctional Institution",
+    "population": 1582,
+    "week_change": -8
+   },
+   {
+    "id": "racine",
+    "name": "Racine Correctional Institution",
+    "population": 1776,
     "week_change": -5
-   },
-   {
-    "id": "green-bay",
-    "name": "Green Bay Correctional Institution",
-    "population": 1127,
-    "week_change": -3
-   },
-   {
-    "id": "oshkosh",
-    "name": "Oshkosh Correctional Institution",
-    "population": 2144,
-    "week_change": -3
    }
   ],
   "largest_gains_year": [
@@ -164,38 +164,58 @@
     "id": "waupun",
     "name": "Waupun Correctional Institution",
     "population": 968,
-    "year_change": 119
+    "year_change": 122
    },
    {
     "id": "kettle-moraine",
     "name": "Kettle Moraine Correctional Institution",
-    "population": 1210,
+    "population": 1207,
     "year_change": 74
-   },
-   {
-    "id": "taycheedah",
-    "name": "Taycheedah Correctional Institution",
-    "population": 1067,
-    "year_change": 63
    },
    {
     "id": "oshkosh",
     "name": "Oshkosh Correctional Institution",
-    "population": 2144,
-    "year_change": 59
+    "population": 2147,
+    "year_change": 60
    },
    {
     "id": "oakhill",
     "name": "Oakhill Correctional Institution",
-    "population": 875,
-    "year_change": 52
+    "population": 878,
+    "year_change": 54
+   },
+   {
+    "id": "taycheedah",
+    "name": "Taycheedah Correctional Institution",
+    "population": 1058,
+    "year_change": 51
    }
   ],
   "at_record": [
    {
+    "id": "racine-youthful-offender",
+    "name": "Racine Youthful Offender Correctional Facility",
+    "population": 474
+   },
+   {
     "id": "fox-lake",
     "name": "Fox Lake Correctional Institution",
-    "population": 1403
+    "population": 1404
+   },
+   {
+    "id": "oshkosh",
+    "name": "Oshkosh Correctional Institution",
+    "population": 2147
+   },
+   {
+    "id": "john-burke",
+    "name": "John C. Burke Correctional Center",
+    "population": 292
+   },
+   {
+    "id": "prairie-du-chien",
+    "name": "Prairie du Chien Correctional Institution",
+    "population": 543
    },
    {
     "id": "vernon-county-jail",
@@ -215,7 +235,7 @@
    {
     "id": "waupaca-county-jail",
     "name": "Waupaca County Jail",
-    "population": 28
+    "population": 33
    },
    {
     "id": "green-lake-county-jail",
@@ -240,6 +260,17 @@
  ],
  "local": [
   {
+   "id": "mcnaughton",
+   "name": "McNaughton Correctional Center",
+   "type": "center",
+   "county": "Oneida",
+   "capacity": 55,
+   "population": 119,
+   "week_change": 1,
+   "year_change": 0,
+   "record": false
+  },
+  {
    "id": "oneida-county-jail",
    "name": "Oneida County Jail",
    "type": "county_jail",
@@ -251,24 +282,13 @@
    "record": false
   },
   {
-   "id": "mcnaughton",
-   "name": "McNaughton Correctional Center",
-   "type": "center",
-   "county": "Oneida",
-   "capacity": 55,
-   "population": 118,
-   "week_change": 1,
-   "year_change": -1,
-   "record": false
-  },
-  {
    "id": "lincoln-county-jail",
    "name": "Lincoln County Jail",
    "type": "county_jail",
    "county": "Lincoln",
    "capacity": null,
    "population": 78,
-   "week_change": 2,
+   "week_change": 0,
    "year_change": 28,
    "record": true
   },
@@ -278,9 +298,9 @@
    "type": "juvenile",
    "county": "Lincoln",
    "capacity": 519,
-   "population": 62,
-   "week_change": -5,
-   "year_change": -4,
+   "population": 63,
+   "week_change": 1,
+   "year_change": -5,
    "record": false
   },
   {
@@ -291,7 +311,7 @@
    "capacity": null,
    "population": 27,
    "week_change": 0,
-   "year_change": 3,
+   "year_change": 0,
    "record": false
   },
   {
@@ -300,9 +320,9 @@
    "type": "juvenile",
    "county": "Lincoln",
    "capacity": 29,
-   "population": 3,
-   "week_change": -1,
-   "year_change": -3,
+   "population": 4,
+   "week_change": 1,
+   "year_change": -1,
    "record": false
   },
   {
