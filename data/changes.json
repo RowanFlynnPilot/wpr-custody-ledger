@@ -1,84 +1,84 @@
 {
- "report_date": "2026-11-27",
- "previous_date": "2026-11-20",
- "year_ago_date": "2025-11-28",
+ "report_date": "2026-12-04",
+ "previous_date": "2026-11-27",
+ "year_ago_date": "2025-12-05",
  "population": {
-  "value": 23946,
-  "week_change": -13,
-  "year_change": 516,
-  "record": false,
-  "record_streak": 0,
+  "value": 23960,
+  "week_change": 14,
+  "year_change": 570,
+  "record": true,
+  "record_streak": 1,
   "prior_peak": {
    "date": "2026-11-20",
    "value": 23959
   }
  },
  "crowding": {
-  "capacity": 17888,
+  "capacity": 17895,
   "capacity_type": "design",
   "percent": 133.9,
-  "over_capacity": 6058,
-  "contract_beds": 520,
+  "over_capacity": 6065,
+  "contract_beds": 528,
   "record_percent": 134.1,
   "record_date": "2026-10-09"
  },
  "men": {
-  "value": 22220,
-  "week_change": -8,
-  "year_change": 429,
+  "value": 22230,
+  "week_change": 10,
+  "year_change": 484,
   "record": false,
   "percent": 131.4
  },
  "women": {
-  "value": 1726,
-  "week_change": -5,
-  "year_change": 87,
+  "value": 1730,
+  "week_change": 4,
+  "year_change": 86,
   "record": false,
-  "percent": 176.3
+  "percent": 176.7
  },
  "county_jails": {
-  "value": 492,
-  "week_change": 4,
-  "year_change": 170,
+  "value": 500,
+  "week_change": 8,
+  "year_change": 178,
   "record": false,
-  "jails_holding": 12,
+  "jails_holding": 13,
   "jails_listed": 26
  },
  "juvenile": {
-  "value": 122,
-  "week_change": 1,
-  "year_change": 15,
+  "value": 121,
+  "week_change": -1,
+  "year_change": 11,
   "record": false
  },
  "supervision": {
-  "population": 63995,
+  "population": 63994,
   "as_of": "2026-09-30",
-  "holds": 835
+  "holds": 821
  },
  "facilities": {
-  "over_capacity": 35,
+  "over_capacity": 34,
   "with_capacity": 37,
   "most_crowded": [
    {
     "id": "milwaukee-womens",
     "name": "Milwaukee Women's Correctional Center",
-    "population": 106,
+    "population": 105,
     "capacity": 42,
-    "percent": 252.4
+    "percent": 250.0
    },
    {
     "id": "drug-abuse",
     "name": "Drug Abuse Correctional Center",
-    "population": 310,
+    "population": 306,
     "capacity": 125,
-    "percent": 248.0
+    "percent": 244.8
    },
    {
     "id": "ellsworth",
     "name": "Robert E. Ellsworth Correctional Center",
-    "population": 508,
+    "population": 513,
     "capacity": 230,
-    "percent": 220.9
+    "percent": 223.0
    },
    {
     "id": "mcnaughton",
@@ -90,73 +90,73 @@
    {
     "id": "oakhill",
     "name": "Oakhill Correctional Institution",
-    "population": 878,
+    "population": 877,
     "capacity": 409,
-    "percent": 214.7
+    "percent": 214.4
    }
   ],
   "largest_gains": [
    {
-    "id": "black-river",
-    "name": "Black River Correctional Center",
-    "population": 136,
-    "week_change": 7
+    "id": "msdf",
+    "name": "Milwaukee Secure Detention Facility",
+    "population": 507,
+    "week_change": 11
+   },
+   {
+    "id": "stanley",
+    "name": "Stanley Correctional Institution",
+    "population": 1588,
+    "week_change": 6
+   },
+   {
+    "id": "ellsworth",
+    "name": "Robert E. Ellsworth Correctional Center",
+    "population": 513,
+    "week_change": 5
+   },
+   {
+    "id": "wood-county-jail",
+    "name": "Wood County Jail",
+    "population": 5,
+    "week_change": 5
    },
    {
     "id": "jackson",
     "name": "Jackson Correctional Institution",
-    "population": 991,
-    "week_change": 5
-   },
-   {
-    "id": "waupaca-county-jail",
-    "name": "Waupaca County Jail",
-    "population": 33,
-    "week_change": 5
-   },
-   {
-    "id": "winnebago",
-    "name": "Winnebago Correctional Center",
-    "population": 295,
-    "week_change": 4
-   },
-   {
-    "id": "marshall-sherrer",
-    "name": "Marshall E. Sherrer Correctional Center",
-    "population": 58,
+    "population": 995,
     "week_change": 4
    }
   ],
   "largest_drops": [
    {
+    "id": "winnebago",
+    "name": "Winnebago Correctional Center",
+    "population": 288,
+    "week_change": -7
+   },
+   {
+    "id": "black-river",
+    "name": "Black River Correctional Center",
+    "population": 132,
+    "week_change": -4
+   },
+   {
+    "id": "drug-abuse",
+    "name": "Drug Abuse Correctional Center",
+    "population": 306,
+    "week_change": -4
+   },
+   {
     "id": "dodge",
     "name": "Dodge Correctional Institution",
-    "population": 1720,
-    "week_change": -15
+    "population": 1717,
+    "week_change": -3
    },
    {
-    "id": "msdf",
-    "name": "Milwaukee Secure Detention Facility",
-    "population": 496,
-    "week_change": -10
-   },
-   {
-    "id": "taycheedah",
-    "name": "Taycheedah Correctional Institution",
-    "population": 1058,
-    "week_change": -9
-   },
-   {
-    "id": "stanley",
-    "name": "Stanley Correctional Institution",
-    "population": 1582,
-    "week_change": -8
-   },
-   {
-    "id": "racine",
-    "name": "Racine Correctional Institution",
-    "population": 1776,
-    "week_change": -5
+    "id": "columbia",
+    "name": "Columbia Correctional Institution",
+    "population": 679,
+    "week_change": -3
    }
   ],
   "largest_gains_year": [
@@ -164,31 +164,31 @@
     "id": "waupun",
     "name": "Waupun Correctional Institution",
     "population": 968,
-    "year_change": 122
+    "year_change": 126
    },
    {
     "id": "kettle-moraine",
     "name": "Kettle Moraine Correctional Institution",
     "population": 1207,
-    "year_change": 74
-   },
-   {
-    "id": "oshkosh",
-    "name": "Oshkosh Correctional Institution",
-    "population": 2147,
-    "year_change": 60
+    "year_change": 69
    },
    {
     "id": "oakhill",
     "name": "Oakhill Correctional Institution",
-    "population": 878,
-    "year_change": 54
+    "population": 877,
+    "year_change": 67
+   },
+   {
+    "id": "oshkosh",
+    "name": "Oshkosh Correctional Institution",
+    "population": 2145,
+    "year_change": 65
    },
    {
     "id": "taycheedah",
     "name": "Taycheedah Correctional Institution",
     "population": 1058,
-    "year_change": 51
+    "year_change": 43
    }
   ],
   "at_record": [
@@ -196,26 +196,6 @@
     "id": "racine-youthful-offender",
     "name": "Racine Youthful Offender Correctional Facility",
     "population": 474
-   },
-   {
-    "id": "fox-lake",
-    "name": "Fox Lake Correctional Institution",
-    "population": 1404
-   },
-   {
-    "id": "oshkosh",
-    "name": "Oshkosh Correctional Institution",
-    "population": 2147
-   },
-   {
-    "id": "john-burke",
-    "name": "John C. Burke Correctional Center",
-    "population": 292
-   },
-   {
-    "id": "prairie-du-chien",
-    "name": "Prairie du Chien Correctional Institution",
-    "population": 543
    },
    {
     "id": "vernon-county-jail",
@@ -230,7 +210,7 @@
    {
     "id": "lincoln-county-jail",
     "name": "Lincoln County Jail",
-    "population": 78
+    "population": 80
    },
    {
     "id": "waupaca-county-jail",
@@ -241,6 +221,11 @@
     "id": "green-lake-county-jail",
     "name": "Green Lake County Jail",
     "population": 12
+   },
+   {
+    "id": "wood-county-jail",
+    "name": "Wood County Jail",
+    "population": 5
    }
   ]
  },
@@ -266,8 +251,8 @@
    "county": "Oneida",
    "capacity": 55,
    "population": 119,
-   "week_change": 1,
-   "year_change": 0,
+   "week_change": 0,
+   "year_change": 2,
    "record": false
   },
   {
@@ -287,9 +272,9 @@
    "type": "county_jail",
    "county": "Lincoln",
    "capacity": null,
-   "population": 78,
-   "week_change": 0,
-   "year_change": 28,
+   "population": 80,
+   "week_change": 2,
+   "year_change": 30,
    "record": true
   },
   {
@@ -299,8 +284,8 @@
    "county": "Lincoln",
    "capacity": 519,
    "population": 63,
-   "week_change": 1,
-   "year_change": -5,
+   "week_change": 0,
+   "year_change": -7,
    "record": false
   },
   {
@@ -315,13 +300,24 @@
    "record": false
   },
   {
+   "id": "wood-county-jail",
+   "name": "Wood County Jail",
+   "type": "county_jail",
+   "county": "Wood",
+   "capacity": null,
+   "population": 5,
+   "week_change": 5,
+   "year_change": 5,
+   "record": true
+  },
+  {
    "id": "copper-lake",
    "name": "Copper Lake School",
    "type": "juvenile",
    "county": "Lincoln",
    "capacity": 29,
    "population": 4,
-   "week_change": 1,
+   "week_change": 0,
    "year_change": -1,
    "record": false
   },
@@ -341,17 +337,6 @@
    "name": "Langlade County Jail",
    "type": "county_jail",
    "county": "Langlade",
-   "capacity": null,
-   "population": 0,
-   "week_change": 0,
-   "year_change": 0,
-   "record": false
-  },
-  {
-   "id": "wood-county-jail",
-   "name": "Wood County Jail",
-   "type": "county_jail",
-   "county": "Wood",
    "capacity": null,
    "population": 0,
    "week_change": 0,
