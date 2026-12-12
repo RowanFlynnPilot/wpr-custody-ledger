@@ -1,0 +1,371 @@
+{
+ "as_of": "2026-10-31",
+ "source": "https://doc.wi.gov/DataResearch/PIOCDF/PIOCDF_2026_10.csv",
+ "sha256": "124e608452c0357d7bb6b4061eb1595a7db8a93feff0f49eec2fb6514e8effa5",
+ "min_cell": 10,
+ "people": 23877,
+ "no_new_sentence": 7980,
+ "people_not_shown_by_county": 30,
+ "counties": [
+  {
+   "county": "Adams",
+   "people": 78,
+   "no_new_sentence": 35
+  },
+  {
+   "county": "Ashland",
+   "people": 71,
+   "no_new_sentence": 27
+  },
+  {
+   "county": "Barron",
+   "people": 144,
+   "no_new_sentence": 37
+  },
+  {
+   "county": "Bayfield",
+   "people": 60,
+   "no_new_sentence": 15
+  },
+  {
+   "county": "Brown",
+   "people": 1428,
+   "no_new_sentence": 559
+  },
+  {
+   "county": "Buffalo",
+   "people": 20,
+   "no_new_sentence": null
+  },
+  {
+   "county": "Burnett",
+   "people": 62,
+   "no_new_sentence": 16
+  },
+  {
+   "county": "Calumet",
+   "people": 157,
+   "no_new_sentence": 37
+  },
+  {
+   "county": "Chippewa",
+   "people": 160,
+   "no_new_sentence": 51
+  },
+  {
+   "county": "Clark",
+   "people": 76,
+   "no_new_sentence": 20
+  },
+  {
+   "county": "Columbia",
+   "people": 232,
+   "no_new_sentence": 77
+  },
+  {
+   "county": "Crawford",
+   "people": 34,
+   "no_new_sentence": 13
+  },
+  {
+   "county": "Dane",
+   "people": 1086,
+   "no_new_sentence": 301
+  },
+  {
+   "county": "Dodge",
+   "people": 248,
+   "no_new_sentence": 83
+  },
+  {
+   "county": "Door",
+   "people": 78,
+   "no_new_sentence": 31
+  },
+  {
+   "county": "Douglas",
+   "people": 195,
+   "no_new_sentence": 32
+  },
+  {
+   "county": "Dunn",
+   "people": 139,
+   "no_new_sentence": 25
+  },
+  {
+   "county": "Eau Claire",
+   "people": 320,
+   "no_new_sentence": 138
+  },
+  {
+   "county": "Florence",
+   "people": 15,
+   "no_new_sentence": null
+  },
+  {
+   "county": "Fond du Lac",
+   "people": 564,
+   "no_new_sentence": 201
+  },
+  {
+   "county": "Forest",
+   "people": 86,
+   "no_new_sentence": 30
+  },
+  {
+   "county": "Grant",
+   "people": 96,
+   "no_new_sentence": 31
+  },
+  {
+   "county": "Green",
+   "people": 62,
+   "no_new_sentence": 20
+  },
+  {
+   "county": "Green Lake",
+   "people": 68,
+   "no_new_sentence": 22
+  },
+  {
+   "county": "Iowa",
+   "people": 40,
+   "no_new_sentence": 16
+  },
+  {
+   "county": "Iron",
+   "people": 16,
+   "no_new_sentence": null
+  },
+  {
+   "county": "Jackson",
+   "people": 84,
+   "no_new_sentence": 34
+  },
+  {
+   "county": "Jefferson",
+   "people": 230,
+   "no_new_sentence": 78
+  },
+  {
+   "county": "Juneau",
+   "people": 115,
+   "no_new_sentence": 31
+  },
+  {
+   "county": "Kenosha",
+   "people": 1065,
+   "no_new_sentence": 375
+  },
+  {
+   "county": "Kewaunee",
+   "people": 34,
+   "no_new_sentence": 11
+  },
+  {
+   "county": "La Crosse",
+   "people": 201,
+   "no_new_sentence": 66
+  },
+  {
+   "county": "Lafayette",
+   "people": 62,
+   "no_new_sentence": 12
+  },
+  {
+   "county": "Langlade",
+   "people": 82,
+   "no_new_sentence": 28
+  },
+  {
+   "county": "Lincoln",
+   "people": 88,
+   "no_new_sentence": 28
+  },
+  {
+   "county": "Manitowoc",
+   "people": 277,
+   "no_new_sentence": 108
+  },
+  {
+   "county": "Marathon",
+   "people": 446,
+   "no_new_sentence": 189
+  },
+  {
+   "county": "Marinette",
+   "people": 266,
+   "no_new_sentence": 109
+  },
+  {
+   "county": "Marquette",
+   "people": 49,
+   "no_new_sentence": 17
+  },
+  {
+   "county": "Menominee",
+   "people": null,
+   "no_new_sentence": null
+  },
+  {
+   "county": "Milwaukee",
+   "people": 7486,
+   "no_new_sentence": 2507
+  },
+  {
+   "county": "Monroe",
+   "people": 161,
+   "no_new_sentence": 52
+  },
+  {
+   "county": "Oconto",
+   "people": 120,
+   "no_new_sentence": 35
+  },
+  {
+   "county": "Oneida",
+   "people": 116,
+   "no_new_sentence": 28
+  },
+  {
+   "county": "Outagamie",
+   "people": 541,
+   "no_new_sentence": 190
+  },
+  {
+   "county": "Ozaukee",
+   "people": 260,
+   "no_new_sentence": 73
+  },
+  {
+   "county": "Pepin",
+   "people": 14,
+   "no_new_sentence": null
+  },
+  {
+   "county": "Pierce",
+   "people": 59,
+   "no_new_sentence": 10
+  },
+  {
+   "county": "Polk",
+   "people": 105,
+   "no_new_sentence": 30
+  },
+  {
+   "county": "Portage",
+   "people": 216,
+   "no_new_sentence": 70
+  },
+  {
+   "county": "Price",
+   "people": 37,
+   "no_new_sentence": 14
+  },
+  {
+   "county": "Racine",
+   "people": 1212,
+   "no_new_sentence": 414
+  },
+  {
+   "county": "Richland",
+   "people": 39,
+   "no_new_sentence": 17
+  },
+  {
+   "county": "Rock",
+   "people": 702,
+   "no_new_sentence": 260
+  },
+  {
+   "county": "Rusk",
+   "people": 45,
+   "no_new_sentence": 16
+  },
+  {
+   "county": "Sauk",
+   "people": 222,
+   "no_new_sentence": 62
+  },
+  {
+   "county": "Sawyer",
+   "people": 90,
+   "no_new_sentence": 26
+  },
+  {
+   "county": "Shawano",
+   "people": 170,
+   "no_new_sentence": 68
+  },
+  {
+   "county": "Sheboygan",
+   "people": 540,
+   "no_new_sentence": 187
+  },
+  {
+   "county": "St. Croix",
+   "people": 170,
+   "no_new_sentence": 24
+  },
+  {
+   "county": "Taylor",
+   "people": 30,
+   "no_new_sentence": null
+  },
+  {
+   "county": "Trempealeau",
+   "people": 49,
+   "no_new_sentence": 13
+  },
+  {
+   "county": "Vernon",
+   "people": 25,
+   "no_new_sentence": null
+  },
+  {
+   "county": "Vilas",
+   "people": 71,
+   "no_new_sentence": 21
+  },
+  {
+   "county": "Walworth",
+   "people": 399,
+   "no_new_sentence": 116
+  },
+  {
+   "county": "Washburn",
+   "people": 44,
+   "no_new_sentence": 13
+  },
+  {
+   "county": "Washington",
+   "people": 400,
+   "no_new_sentence": 140
+  },
+  {
+   "county": "Waukesha",
+   "people": 990,
+   "no_new_sentence": 305
+  },
+  {
+   "county": "Waupaca",
+   "people": 147,
+   "no_new_sentence": 51
+  },
+  {
+   "county": "Waushara",
+   "people": 105,
+   "no_new_sentence": 39
+  },
+  {
+   "county": "Winnebago",
+   "people": 480,
+   "no_new_sentence": 166
+  },
+  {
+   "county": "Wood",
+   "people": 268,
+   "no_new_sentence": 99
+  }
+ ]
+}
