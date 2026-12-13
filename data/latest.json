@@ -1,22 +1,22 @@
 {
- "report_date": "2026-12-04",
- "population": 23960,
- "capacity": 17895,
+ "report_date": "2026-12-11",
+ "population": 23972,
+ "capacity": 17899,
  "capacity_type": "design",
- "capacity_printed": 17895,
- "men_population": 22230,
- "men_capacity": 16916,
- "women_population": 1730,
- "women_capacity": 979,
- "contract_population": 528,
- "contract_county_jails": 500,
+ "capacity_printed": 17899,
+ "men_population": 22237,
+ "men_capacity": 16915,
+ "women_population": 1735,
+ "women_capacity": 984,
+ "contract_population": 529,
+ "contract_county_jails": 501,
  "contract_out_of_state": 0,
  "contract_federal": 0,
  "juvenile_population": 121,
- "supervision_population": 63994,
+ "supervision_population": 63998,
  "supervision_as_of": "2026-09-30",
- "supervision_holds": 821,
- "source": "https://doc.wi.gov/DataResearch/WeeklyPopulationReports/fri_12_04_2026.pdf",
+ "supervision_holds": 829,
+ "source": "https://doc.wi.gov/DataResearch/WeeklyPopulationReports/fri_12_11_2026.pdf",
  "facilities": [
   {
    "id": "dodge",
@@ -26,7 +26,7 @@
    "security": "maximum",
    "sex": "both",
    "capacity": 1165,
-   "population": 1717
+   "population": 1727
   },
   {
    "id": "waupun",
@@ -36,7 +36,7 @@
    "security": "maximum",
    "sex": "male",
    "capacity": 882,
-   "population": 968
+   "population": 971
   },
   {
    "id": "green-bay",
@@ -46,7 +46,7 @@
    "security": "maximum",
    "sex": "male",
    "capacity": 749,
-   "population": 1132
+   "population": 1129
   },
   {
    "id": "columbia",
@@ -66,7 +66,7 @@
    "security": "maximum",
    "sex": "male",
    "capacity": 501,
-   "population": 495
+   "population": 494
   },
   {
    "id": "fox-lake",
@@ -76,7 +76,7 @@
    "security": "medium",
    "sex": "male",
    "capacity": 979,
-   "population": 1401
+   "population": 1403
   },
   {
    "id": "jackson",
@@ -86,7 +86,7 @@
    "security": "medium",
    "sex": "male",
    "capacity": 837,
-   "population": 995
+   "population": 998
   },
   {
    "id": "kettle-moraine",
@@ -96,7 +96,7 @@
    "security": "medium",
    "sex": "male",
    "capacity": 783,
-   "population": 1207
+   "population": 1202
   },
   {
    "id": "new-lisbon",
@@ -106,7 +106,7 @@
    "security": "medium",
    "sex": "male",
    "capacity": 950,
-   "population": 1044
+   "population": 1042
   },
   {
    "id": "oshkosh",
@@ -116,7 +116,7 @@
    "security": "medium",
    "sex": "male",
    "capacity": 1494,
-   "population": 2145
+   "population": 2147
   },
   {
    "id": "racine",
@@ -136,7 +136,7 @@
    "security": "medium",
    "sex": "male",
    "capacity": 400,
-   "population": 474
+   "population": 472
   },
   {
    "id": "redgranite",
@@ -146,7 +146,7 @@
    "security": "medium",
    "sex": "male",
    "capacity": 990,
-   "population": 1030
+   "population": 1027
   },
   {
    "id": "stanley",
@@ -156,7 +156,7 @@
    "security": "medium",
    "sex": "male",
    "capacity": 1500,
-   "population": 1588
+   "population": 1591
   },
   {
    "id": "chippewa-valley",
@@ -166,7 +166,7 @@
    "security": "minimum",
    "sex": "male",
    "capacity": 450,
-   "population": 506
+   "population": 509
   },
   {
    "id": "oakhill",
@@ -176,7 +176,7 @@
    "security": "minimum",
    "sex": "male",
    "capacity": 409,
-   "population": 877
+   "population": 879
   },
   {
    "id": "prairie-du-chien",
@@ -186,7 +186,7 @@
    "security": "minimum",
    "sex": "male",
    "capacity": 326,
-   "population": 540
+   "population": 539
   },
   {
    "id": "sturtevant",
@@ -206,7 +206,7 @@
    "security": "minimum",
    "sex": "male",
    "capacity": 66,
-   "population": 132
+   "population": 118
   },
   {
    "id": "drug-abuse",
@@ -216,7 +216,7 @@
    "security": "minimum",
    "sex": "male",
    "capacity": 125,
-   "population": 306
+   "population": 303
   },
   {
    "id": "felmers-chaney",
@@ -236,7 +236,7 @@
    "security": "minimum",
    "sex": "male",
    "capacity": 50,
-   "population": 94
+   "population": 95
   },
   {
    "id": "gordon",
@@ -256,7 +256,7 @@
    "security": "minimum",
    "sex": "male",
    "capacity": 186,
-   "population": 289
+   "population": 291
   },
   {
    "id": "kenosha",
@@ -266,7 +266,7 @@
    "security": "minimum",
    "sex": "male",
    "capacity": 60,
-   "population": 119
+   "population": 117
   },
   {
    "id": "marshall-sherrer",
@@ -276,7 +276,7 @@
    "security": "minimum",
    "sex": "male",
    "capacity": 32,
-   "population": 58
+   "population": 57
   },
   {
    "id": "mcnaughton",
@@ -296,7 +296,7 @@
    "security": "minimum",
    "sex": "male",
    "capacity": 78,
-   "population": 131
+   "population": 132
   },
   {
    "id": "sanger-powers",
@@ -306,7 +306,7 @@
    "security": "minimum",
    "sex": "male",
    "capacity": 60,
-   "population": 118
+   "population": 120
   },
   {
    "id": "st-croix",
@@ -316,7 +316,7 @@
    "security": "minimum",
    "sex": "male",
    "capacity": 94,
-   "population": 121
+   "population": 124
   },
   {
    "id": "thompson",
@@ -326,7 +326,7 @@
    "security": "minimum",
    "sex": "male",
    "capacity": 118,
-   "population": 123
+   "population": 121
   },
   {
    "id": "winnebago",
@@ -336,7 +336,7 @@
    "security": "minimum",
    "sex": "male",
    "capacity": 210,
-   "population": 288
+   "population": 293
   },
   {
    "id": "interstate-compact",
@@ -415,7 +415,7 @@
    "security": null,
    "sex": "both",
    "capacity": null,
-   "population": 12
+   "population": 11
   },
   {
    "id": "milwaukee-house-of-correction",
@@ -445,7 +445,7 @@
    "security": null,
    "sex": "both",
    "capacity": null,
-   "population": 28
+   "population": 26
   },
   {
    "id": "langlade-county-jail",
@@ -485,7 +485,7 @@
    "security": null,
    "sex": "both",
    "capacity": null,
-   "population": 119
+   "population": 118
   },
   {
    "id": "outagamie-county-jail",
@@ -515,7 +515,7 @@
    "security": null,
    "sex": "both",
    "capacity": null,
-   "population": 84
+   "population": 79
   },
   {
    "id": "rock-county-jail",
@@ -585,7 +585,7 @@
    "security": null,
    "sex": "both",
    "capacity": null,
-   "population": 28
+   "population": 34
   },
   {
    "id": "winnebago-county-jail",
@@ -605,7 +605,7 @@
    "security": null,
    "sex": "both",
    "capacity": null,
-   "population": 5
+   "population": 9
   },
   {
    "id": "wrc",
@@ -614,8 +614,8 @@
    "county": "Winnebago",
    "security": null,
    "sex": "male",
-   "capacity": 419,
-   "population": 419
+   "capacity": 420,
+   "population": 420
   },
   {
    "id": "msdf",
@@ -624,8 +624,8 @@
    "county": "Milwaukee",
    "security": null,
    "sex": "male",
-   "capacity": 460,
-   "population": 507
+   "capacity": 462,
+   "population": 514
   },
   {
    "id": "taycheedah",
@@ -645,7 +645,7 @@
    "security": "minimum",
    "sex": "female",
    "capacity": 42,
-   "population": 105
+   "population": 106
   },
   {
    "id": "ellsworth",
@@ -655,7 +655,7 @@
    "security": "minimum",
    "sex": "female",
    "capacity": 230,
-   "population": 513
+   "population": 512
   }
  ],
  "juvenile": [
@@ -667,7 +667,7 @@
    "security": null,
    "sex": "male",
    "capacity": 519,
-   "population": 63
+   "population": 58
   },
   {
    "id": "southeast-regional",
@@ -677,7 +677,7 @@
    "security": null,
    "sex": "male",
    "capacity": 32,
-   "population": 8
+   "population": 12
   },
   {
    "id": "mendota-juvenile",
@@ -687,7 +687,7 @@
    "security": null,
    "sex": "both",
    "capacity": 93,
-   "population": 44
+   "population": 46
   },
   {
    "id": "grow-academy",
@@ -706,7 +706,7 @@
    "security": null,
    "sex": "female",
    "capacity": 29,
-   "population": 4
+   "population": 3
   }
  ]
 }
